@@ -1,0 +1,7 @@
+.env
+token.json
+Clave_Calendar.json
+clave_bot_sheet.json
+__pycache__/
+*.pyc
+*.log
