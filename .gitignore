@@ -5,3 +5,4 @@ clave_bot_sheet.json
 __pycache__/
 *.pyc
 *.log
+com.antpack.calendarios.plist

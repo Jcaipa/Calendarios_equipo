@@ -1,0 +1,2 @@
+0 13 * * * /app/run.sh >> /var/log/cron.log 2>&1
+# 13:00 UTC = 08:00 Colombia (UTC-5)
